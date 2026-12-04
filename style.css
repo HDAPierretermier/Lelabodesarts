@@ -1,16 +1,15 @@
 /* ==========================================================
    Le Labo des Arts — Lycée Pierre Termier (Grenoble)
-   Pour changer les couleurs, modifie uniquement le bloc :root
    ========================================================== */
 
 :root{
   --blanc:#ffffff;
-  --fond-alt:#f1f3ff;       /* bleu très pâle pour alterner les sections */
-  --encre:#1b1d2a;          /* texte principal */
-  --gris:#575c70;           /* texte secondaire */
+  --fond-alt:#f1f3ff;
+  --encre:#1b1d2a;
+  --gris:#575c70;
   --trait:#e4e7f5;
 
-  --bleu:#3347e0;           /* couleur principale */
+  --bleu:#3347e0;
   --bleu-fonce:#2433b3;
   --bleu-pale:#e6e9ff;
   --jaune:#ffd45e;
@@ -20,7 +19,7 @@
   --menthe:#2fb58a;
   --menthe-pale:#d9f5ea;
 
-  --rond:24px;              /* arrondi des grandes cartes et images */
+  --rond:24px;
   --titre:"Fraunces",Georgia,"Times New Roman",serif;
   --texte:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
@@ -72,7 +71,7 @@ p{margin:0}
 .visuel::after{width:22%;aspect-ratio:1;background:var(--corail);bottom:10%;left:-6%}
 .visuel .media{position:relative;z-index:1;border-radius:40px;box-shadow:0 20px 40px -22px rgba(51,71,224,.45)}
 
-/* ---------- Rubriques (6 grandes cartes de la maquette) ---------- */
+/* ---------- Rubriques ---------- */
 .rubriques{padding:0 0 1.5rem}
 .rubriques ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .rubriques a{display:flex;gap:1rem;align-items:flex-start;height:100%;padding:1.4rem 1.5rem;border-radius:var(--rond);transition:transform .2s}
@@ -117,7 +116,7 @@ p{margin:0}
 .liste-actus h3{margin-top:0;font-size:1.25rem}
 .article[hidden]{display:none}
 
-/* Grilles de cartes (Visites, Coups de cœur, L'art près de chez nous) */
+/* Grilles de cartes */
 .sorties{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.6rem}
 .sorties article{background:var(--fond-alt);padding:.9rem .9rem 1.5rem;border-radius:calc(var(--rond) + 8px)}
 .section.alt .sorties article{background:var(--blanc)}
@@ -146,7 +145,7 @@ p{margin:0}
 .carte-audio p{color:var(--gris);font-size:.95rem}
 .carte-audio audio{width:100%;margin-top:auto}
 
-/* Le blog, c'est aussi... + Fonctionnement éditorial */
+/* Le blog, c'est aussi... */
 .bonus-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.5rem}
 .carte-bonus{padding:1.8rem;border-radius:var(--rond);background:var(--fond-alt)}
 .carte-bonus:nth-child(2){background:var(--jaune-pale)}

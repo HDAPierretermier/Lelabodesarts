@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le Labo des Arts — Lycée Pierre Termier (Grenoble)</title>
 
-<!-- Polices (nécessitent internet ; sans connexion, des polices de secours s'affichent) -->
+<!-- Polices -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -17,7 +17,10 @@
 <!-- ================= EN-TÊTE ================= -->
 <header class="entete">
   <div class="conteneur">
-    <a href="#accueil" class="marque"><b>LDA</b> Le Labo des Arts</a>
+    <a href="#accueil" class="marque">
+      <img src="logo.png" alt="Logo Le Labo des Arts" class="logo-img">
+      <span>Le Labo des Arts</span>
+    </a>
     <nav class="menu" aria-label="Navigation principale">
       <a href="#visites">Nos visites</a>
       <a href="#actus">L’actualité</a>
@@ -50,7 +53,7 @@
     </figure>
   </div>
 
-  <!-- ================= BANDEAU DES RUBRIQUES (6 RUBRIQUES DE LA MAQUETTE) ================= -->
+  <!-- ================= BANDEAU DES RUBRIQUES ================= -->
   <nav class="rubriques" id="alaune" aria-label="Rubriques du magazine">
     <div class="conteneur">
       <ul>
@@ -126,7 +129,7 @@
       <div class="sorties">
         <article>
           <div class="media" data-fichier="images/visite-1.jpg">
-            <img src="images/visite-1.jpg" alt="[Description de la visite]" onerror="this.remove()">
+            <img src="images/visite-1.jpg" alt="[Description]" onerror="this.remove()">
           </div>
           <h3>[Musée de Grenoble — Exposition]</h3>
           <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
@@ -134,7 +137,7 @@
         </article>
         <article>
           <div class="media" data-fichier="images/visite-2.jpg">
-            <img src="images/visite-2.jpg" alt="[Description de la visite]" onerror="this.remove()">
+            <img src="images/visite-2.jpg" alt="[Description]" onerror="this.remove()">
           </div>
           <h3>[Lieu culturel ou monument]</h3>
           <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
@@ -142,7 +145,7 @@
         </article>
         <article>
           <div class="media" data-fichier="images/visite-3.jpg">
-            <img src="images/visite-3.jpg" alt="[Description de la visite]" onerror="this.remove()">
+            <img src="images/visite-3.jpg" alt="[Description]" onerror="this.remove()">
           </div>
           <h3>[Spectacle, galerie ou fondation]</h3>
           <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
@@ -286,7 +289,7 @@
     </div>
   </section>
 
-  <!-- ================= L'ART PRÈS DE CHEZ NOUS (GRENOBLE / ISÈRE) ================= -->
+  <!-- ================= L'ART PRÈS DE CHEZ NOUS ================= -->
   <section class="section" id="local">
     <div class="conteneur">
       <div class="titre-section">
@@ -347,7 +350,6 @@
             </div>
           </div>
           <p>[Présentation de la chronique audio enregistrée par les élèves de l’option Histoire des arts.]</p>
-          <!-- Remplace src par le chemin de ton fichier mp3 dans le dossier audio/ -->
           <audio controls preload="none">
             <source src="audio/episode-1.mp3" type="audio/mpeg">
             Votre navigateur ne supporte pas la lecture audio.
@@ -396,7 +398,6 @@
         </article>
       </div>
 
-      <!-- Fonctionnement éditorial (issu de la maquette) -->
       <aside class="editorial">
         <h3>Fonctionnement éditorial</h3>
         <p>Les élèves proposent et rédigent les articles ; l’enseignante relit et valide avant publication. Le blog <strong>Le Labo des Arts</strong> est destiné à la communauté du lycée Pierre Termier (Grenoble). Les modalités d’accès, les droits à l’image et les autorisations de publication sont vérifiés avec l’établissement.</p>
@@ -421,7 +422,6 @@
 </footer>
 
 <script>
-  // Filtre par catégorie sur l'actualité des arts
   var boutons = document.querySelectorAll('.filtre button');
   var articles = document.querySelectorAll('#actus .article');
   boutons.forEach(function (bouton) {

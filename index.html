@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDA Pierre Termier — Option Histoire des arts</title>
+
+<!-- Polices (nécessitent internet ; sans connexion, des polices de secours s'affichent) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= EN-TÊTE ================= -->
+<header class="entete">
+  <div class="conteneur">
+    <a href="#accueil" class="marque"><b>HDA</b> Pierre Termier</a>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="#actus">Actus</a>
+      <a href="#sorties">Sorties</a>
+      <a href="#oeuvre">Œuvre du mois</a>
+      <a href="#option">L’option</a>
+    </nav>
+  </div>
+</header>
+
+<main id="accueil">
+
+  <!-- ================= ACCUEIL ================= -->
+  <div class="conteneur accueil">
+    <div>
+      <h1>[Titre d’accroche du site]</h1>
+      <p class="intro">[Deux phrases pour présenter l’option Histoire des arts : ce qu’on y étudie et ce que ce site propose aux élèves de Première et de Terminale.]</p>
+      <div class="actions">
+        <a class="btn plein" href="#actus">Lire les actualités</a>
+        <a class="btn" href="#option">Découvrir l’option</a>
+      </div>
+    </div>
+    <figure class="visuel" style="margin:0">
+      <div class="media large" data-fichier="images/accueil.jpg">
+        <img src="images/accueil.jpg" alt="[Description de l’image]" onerror="this.remove()">
+      </div>
+      <figcaption class="legende" style="position:relative;z-index:1">[Titre de l’œuvre, artiste, date, lieu de conservation]</figcaption>
+    </figure>
+  </div>
+
+  <!-- ================= BANDEAU DES RUBRIQUES ================= -->
+  <nav class="rubriques" aria-label="Rubriques du site">
+    <div class="conteneur">
+      <ul>
+        <li><a href="#actus"><i class="pastille">📰</i><div><strong>Actus des arts</strong><span>Expositions, découvertes, débats</span></div></a></li>
+        <li><a href="#sorties"><i class="pastille">🏛️</i><div><strong>Nos sorties</strong><span>Musées, monuments, spectacles</span></div></a></li>
+        <li><a href="#oeuvre"><i class="pastille">🖼️</i><div><strong>Œuvre du mois</strong><span>Une œuvre analysée par la classe</span></div></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= ACTUS ================= -->
+  <section class="section" id="actus">
+    <div class="conteneur">
+      <div class="titre-section">
+        <h2>Actus des arts</h2>
+        <a class="lien" href="#">Toutes les actualités</a>
+      </div>
+
+      <div class="filtre" role="group" aria-label="Filtrer par niveau">
+        <button type="button" aria-pressed="true" data-niveau="tous">Tous</button>
+        <button type="button" aria-pressed="false" data-niveau="premiere">Premières</button>
+        <button type="button" aria-pressed="false" data-niveau="terminale">Terminales</button>
+      </div>
+
+      <div class="actus">
+        <article class="article une" data-niveau="premiere">
+          <div class="media large" data-fichier="images/actu-1.jpg">
+            <img src="images/actu-1.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Titre de l’article à la une]</h3>
+          <p>[Résumé de l’actualité en deux ou trois lignes, rédigé par l’élève.]</p>
+          <div class="infos"><span class="badge">Exposition</span><span>[JJ mois AAAA]</span><span>par [Prénom]</span></div>
+        </article>
+
+        <div class="liste-actus">
+          <article class="article" data-niveau="terminale">
+            <div class="media carre" data-fichier="images/actu-2.jpg">
+              <img src="images/actu-2.jpg" alt="[Description]" onerror="this.remove()">
+            </div>
+            <div>
+              <h3>[Titre de l’article]</h3>
+              <p>[Résumé en une ou deux lignes.]</p>
+              <div class="infos"><span class="badge jaune">Patrimoine</span><span>[JJ mois AAAA]</span></div>
+            </div>
+          </article>
+          <article class="article" data-niveau="premiere">
+            <div class="media carre" data-fichier="images/actu-3.jpg">
+              <img src="images/actu-3.jpg" alt="[Description]" onerror="this.remove()">
+            </div>
+            <div>
+              <h3>[Titre de l’article]</h3>
+              <p>[Résumé en une ou deux lignes.]</p>
+              <div class="infos"><span class="badge corail">Architecture</span><span>[JJ mois AAAA]</span></div>
+            </div>
+          </article>
+          <article class="article" data-niveau="terminale">
+            <div class="media carre" data-fichier="images/actu-4.jpg">
+              <img src="images/actu-4.jpg" alt="[Description]" onerror="this.remove()">
+            </div>
+            <div>
+              <h3>[Titre de l’article]</h3>
+              <p>[Résumé en une ou deux lignes.]</p>
+              <div class="infos"><span class="badge menthe">Musique</span><span>[JJ mois AAAA]</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SORTIES ================= -->
+  <section class="section alt" id="sorties">
+    <div class="conteneur">
+      <div class="titre-section">
+        <h2>Nos sorties</h2>
+        <a class="lien" href="#">Toutes les sorties</a>
+      </div>
+      <div class="sorties">
+        <article>
+          <div class="media" data-fichier="images/sortie-1.jpg">
+            <img src="images/sortie-1.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Lieu de la sortie]</h3>
+          <p>[Court compte rendu de la visite.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/sortie-2.jpg">
+            <img src="images/sortie-2.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Lieu de la sortie]</h3>
+          <p>[Court compte rendu de la visite.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/sortie-3.jpg">
+            <img src="images/sortie-3.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Lieu de la sortie]</h3>
+          <p>[Court compte rendu de la visite.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ŒUVRE DU MOIS ================= -->
+  <section class="section" id="oeuvre">
+    <div class="conteneur oeuvre">
+      <figure style="margin:0">
+        <div class="media portrait" data-fichier="images/oeuvre.jpg">
+          <img src="images/oeuvre.jpg" alt="[Description de l’œuvre]" onerror="this.remove()">
+        </div>
+      </figure>
+      <div>
+        <h2>[Titre de l’œuvre du mois]</h2>
+        <p class="texte">[Présentation et analyse rédigées par les élèves : contexte, composition, enjeux, postérité.]</p>
+        <dl class="fiche">
+          <dt>Artiste</dt><dd>[Nom]</dd>
+          <dt>Date</dt><dd>[Année]</dd>
+          <dt>Courant</dt><dd>[Mouvement artistique]</dd>
+          <dt>Conservée à</dt><dd>[Musée ou lieu]</dd>
+        </dl>
+        <a class="btn" href="#">Lire l’analyse complète</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= L'OPTION ================= -->
+  <section class="section alt" id="option">
+    <div class="conteneur apropos">
+      <div>
+        <h2>L’option Histoire des arts</h2>
+        <p class="texte">[Présentation générale de l’option, de son programme et de l’équipe pédagogique.]</p>
+      </div>
+      <div class="niveaux">
+        <div class="niveau">
+          <span class="badge">Première</span>
+          <h3>[Intitulé]</h3>
+          <p>[Programme, rythme, projets de l’année.]</p>
+        </div>
+        <div class="niveau">
+          <span class="badge corail">Terminale</span>
+          <h3>[Intitulé]</h3>
+          <p>[Programme, oral, projets de l’année.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= PIED DE PAGE ================= -->
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <strong>HDA Pierre Termier</strong>
+      Option Histoire des arts · [Nom du lycée]
+    </div>
+    <div>
+      Contact : [adresse e-mail]<br>
+      <a href="#">Mentions légales</a> · <a href="#">Crédits des images</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Filtre Premières / Terminales sur les actualités
+  var boutons = document.querySelectorAll('.filtre button');
+  var articles = document.querySelectorAll('#actus .article');
+  boutons.forEach(function (bouton) {
+    bouton.addEventListener('click', function () {
+      boutons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      bouton.setAttribute('aria-pressed', 'true');
+      var niveau = bouton.dataset.niveau;
+      articles.forEach(function (a) {
+        a.hidden = (niveau !== 'tous' && a.dataset.niveau !== niveau);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

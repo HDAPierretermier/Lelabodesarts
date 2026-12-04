@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HDA Pierre Termier — Option Histoire des arts</title>
+<title>Le Labo des Arts — Lycée Pierre Termier (Grenoble)</title>
 
 <!-- Polices (nécessitent internet ; sans connexion, des polices de secours s'affichent) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,12 +17,14 @@
 <!-- ================= EN-TÊTE ================= -->
 <header class="entete">
   <div class="conteneur">
-    <a href="#accueil" class="marque"><b>HDA</b> Pierre Termier</a>
+    <a href="#accueil" class="marque"><b>LDA</b> Le Labo des Arts</a>
     <nav class="menu" aria-label="Navigation principale">
-      <a href="#actus">Actus</a>
-      <a href="#sorties">Sorties</a>
-      <a href="#oeuvre">Œuvre du mois</a>
-      <a href="#option">L’option</a>
+      <a href="#visites">Nos visites</a>
+      <a href="#actus">L’actualité</a>
+      <a href="#oeuvre">Œuvre de la semaine</a>
+      <a href="#coups-de-coeur">Coups de cœur</a>
+      <a href="#local">Près de chez nous</a>
+      <a href="#debats">Débats &amp; podcasts</a>
     </nav>
   </div>
 </header>
@@ -32,85 +34,181 @@
   <!-- ================= ACCUEIL ================= -->
   <div class="conteneur accueil">
     <div>
-      <h1>[Titre d’accroche du site]</h1>
-      <p class="intro">[Deux phrases pour présenter l’option Histoire des arts : ce qu’on y étudie et ce que ce site propose aux élèves de Première et de Terminale.]</p>
+      <p class="surtitre">Le magazine culturel du lycée · Regarder · Comprendre · Analyser · Partager</p>
+      <h1>Le Labo des Arts</h1>
+      <p class="intro">Bienvenue sur le blog des élèves de l’option Histoire des arts du lycée Pierre Termier à Grenoble. Visites, œuvres, actualités et regards personnels : explorez les découvertes artistiques de la classe.</p>
       <div class="actions">
-        <a class="btn plein" href="#actus">Lire les actualités</a>
-        <a class="btn" href="#option">Découvrir l’option</a>
+        <a class="btn plein" href="#alaune">À la une</a>
+        <a class="btn" href="#visites">Découvrir nos visites</a>
       </div>
     </div>
     <figure class="visuel" style="margin:0">
       <div class="media large" data-fichier="images/accueil.jpg">
-        <img src="images/accueil.jpg" alt="[Description de l’image]" onerror="this.remove()">
+        <img src="images/accueil.jpg" alt="[Description de l’image d’accueil]" onerror="this.remove()">
       </div>
       <figcaption class="legende" style="position:relative;z-index:1">[Titre de l’œuvre, artiste, date, lieu de conservation]</figcaption>
     </figure>
   </div>
 
-  <!-- ================= BANDEAU DES RUBRIQUES ================= -->
-  <nav class="rubriques" aria-label="Rubriques du site">
+  <!-- ================= BANDEAU DES RUBRIQUES (6 RUBRIQUES DE LA MAQUETTE) ================= -->
+  <nav class="rubriques" id="alaune" aria-label="Rubriques du magazine">
     <div class="conteneur">
       <ul>
-        <li><a href="#actus"><i class="pastille">📰</i><div><strong>Actus des arts</strong><span>Expositions, découvertes, débats</span></div></a></li>
-        <li><a href="#sorties"><i class="pastille">🏛️</i><div><strong>Nos sorties</strong><span>Musées, monuments, spectacles</span></div></a></li>
-        <li><a href="#oeuvre"><i class="pastille">🖼️</i><div><strong>Œuvre du mois</strong><span>Une œuvre analysée par la classe</span></div></a></li>
+        <li>
+          <a href="#visites">
+            <i class="pastille">🏛️</i>
+            <div>
+              <strong>Nos visites</strong>
+              <span>Expositions, musées et patrimoine : nos comptes rendus de sorties et impressions.</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#actus">
+            <i class="pastille">📰</i>
+            <div>
+              <strong>L’actualité des arts</strong>
+              <span>Expositions, artistes, découvertes, restaurations et débats artistiques.</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#oeuvre">
+            <i class="pastille">🖼️</i>
+            <div>
+              <strong>L’œuvre de la semaine</strong>
+              <span>Une œuvre à regarder autrement : repères, analyse plastique et question ouverte.</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#coups-de-coeur">
+            <i class="pastille">❤️</i>
+            <div>
+              <strong>Nos coups de cœur</strong>
+              <span>Les choix des élèves : une œuvre, un artiste ou une exposition à faire découvrir.</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#local">
+            <i class="pastille">🏔️</i>
+            <div>
+              <strong>L’art près de chez nous</strong>
+              <span>Patrimoine et création en région grenobloise et iséroise : architecture, art urbain et lieux culturels.</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#debats">
+            <i class="pastille">🎙️</i>
+            <div>
+              <strong>Débats &amp; podcasts</strong>
+              <span>Discuter, argumenter, faire entendre nos voix : chroniques audio et regards croisés.</span>
+            </div>
+          </a>
+        </li>
       </ul>
     </div>
   </nav>
 
-  <!-- ================= ACTUS ================= -->
-  <section class="section" id="actus">
+  <!-- ================= NOS VISITES ================= -->
+  <section class="section" id="visites">
     <div class="conteneur">
       <div class="titre-section">
-        <h2>Actus des arts</h2>
+        <div>
+          <span class="badge corail">Expositions, musées et patrimoine</span>
+          <h2>Nos visites</h2>
+        </div>
+        <a class="lien" href="#">Toutes nos visites</a>
+      </div>
+      <p class="chapo">Les comptes rendus de nos sorties, les œuvres qui nous ont marqués et nos impressions.</p>
+      <div class="sorties">
+        <article>
+          <div class="media" data-fichier="images/visite-1.jpg">
+            <img src="images/visite-1.jpg" alt="[Description de la visite]" onerror="this.remove()">
+          </div>
+          <h3>[Musée de Grenoble — Exposition]</h3>
+          <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/visite-2.jpg">
+            <img src="images/visite-2.jpg" alt="[Description de la visite]" onerror="this.remove()">
+          </div>
+          <h3>[Lieu culturel ou monument]</h3>
+          <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/visite-3.jpg">
+            <img src="images/visite-3.jpg" alt="[Description de la visite]" onerror="this.remove()">
+          </div>
+          <h3>[Spectacle, galerie ou fondation]</h3>
+          <p>[Compte rendu de la sortie, œuvre marquante et regard personnel des élèves.]</p>
+          <time>[Mois AAAA]</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= L'ACTUALITÉ DES ARTS ================= -->
+  <section class="section alt" id="actus">
+    <div class="conteneur">
+      <div class="titre-section">
+        <div>
+          <span class="badge">Ce qui se passe dans le monde culturel</span>
+          <h2>L’actualité des arts</h2>
+        </div>
         <a class="lien" href="#">Toutes les actualités</a>
       </div>
 
-      <div class="filtre" role="group" aria-label="Filtrer par niveau">
-        <button type="button" aria-pressed="true" data-niveau="tous">Tous</button>
-        <button type="button" aria-pressed="false" data-niveau="premiere">Premières</button>
-        <button type="button" aria-pressed="false" data-niveau="terminale">Terminales</button>
+      <div class="filtre" role="group" aria-label="Filtrer par catégorie">
+        <button type="button" aria-pressed="true" data-categorie="tous">Tout</button>
+        <button type="button" aria-pressed="false" data-categorie="exposition">Expositions</button>
+        <button type="button" aria-pressed="false" data-categorie="restauration">Restaurations</button>
+        <button type="button" aria-pressed="false" data-categorie="decouverte">Découvertes</button>
       </div>
 
       <div class="actus">
-        <article class="article une" data-niveau="premiere">
+        <article class="article une" data-categorie="exposition">
           <div class="media large" data-fichier="images/actu-1.jpg">
             <img src="images/actu-1.jpg" alt="[Description]" onerror="this.remove()">
           </div>
-          <h3>[Titre de l’article à la une]</h3>
-          <p>[Résumé de l’actualité en deux ou trois lignes, rédigé par l’élève.]</p>
+          <h3>[Titre de l’actualité culturelle à la une]</h3>
+          <p>[Expositions, artistes, découvertes, restaurations et débats artistiques : résumé rédigé par un élève.]</p>
           <div class="infos"><span class="badge">Exposition</span><span>[JJ mois AAAA]</span><span>par [Prénom]</span></div>
         </article>
 
         <div class="liste-actus">
-          <article class="article" data-niveau="terminale">
+          <article class="article" data-categorie="restauration">
             <div class="media carre" data-fichier="images/actu-2.jpg">
               <img src="images/actu-2.jpg" alt="[Description]" onerror="this.remove()">
             </div>
             <div>
-              <h3>[Titre de l’article]</h3>
+              <h3>[Titre sur une restauration]</h3>
               <p>[Résumé en une ou deux lignes.]</p>
-              <div class="infos"><span class="badge jaune">Patrimoine</span><span>[JJ mois AAAA]</span></div>
+              <div class="infos"><span class="badge jaune">Restauration</span><span>[JJ mois AAAA]</span></div>
             </div>
           </article>
-          <article class="article" data-niveau="premiere">
+          <article class="article" data-categorie="decouverte">
             <div class="media carre" data-fichier="images/actu-3.jpg">
               <img src="images/actu-3.jpg" alt="[Description]" onerror="this.remove()">
             </div>
             <div>
-              <h3>[Titre de l’article]</h3>
+              <h3>[Titre sur une découverte artistique]</h3>
               <p>[Résumé en une ou deux lignes.]</p>
-              <div class="infos"><span class="badge corail">Architecture</span><span>[JJ mois AAAA]</span></div>
+              <div class="infos"><span class="badge corail">Découverte</span><span>[JJ mois AAAA]</span></div>
             </div>
           </article>
-          <article class="article" data-niveau="terminale">
+          <article class="article" data-categorie="exposition">
             <div class="media carre" data-fichier="images/actu-4.jpg">
               <img src="images/actu-4.jpg" alt="[Description]" onerror="this.remove()">
             </div>
             <div>
-              <h3>[Titre de l’article]</h3>
+              <h3>[Titre sur un événement culturel]</h3>
               <p>[Résumé en une ou deux lignes.]</p>
-              <div class="infos"><span class="badge menthe">Musique</span><span>[JJ mois AAAA]</span></div>
+              <div class="infos"><span class="badge menthe">Débat culturel</span><span>[JJ mois AAAA]</span></div>
             </div>
           </article>
         </div>
@@ -118,83 +216,191 @@
     </div>
   </section>
 
-  <!-- ================= SORTIES ================= -->
-  <section class="section alt" id="sorties">
-    <div class="conteneur">
-      <div class="titre-section">
-        <h2>Nos sorties</h2>
-        <a class="lien" href="#">Toutes les sorties</a>
-      </div>
-      <div class="sorties">
-        <article>
-          <div class="media" data-fichier="images/sortie-1.jpg">
-            <img src="images/sortie-1.jpg" alt="[Description]" onerror="this.remove()">
-          </div>
-          <h3>[Lieu de la sortie]</h3>
-          <p>[Court compte rendu de la visite.]</p>
-          <time>[Mois AAAA]</time>
-        </article>
-        <article>
-          <div class="media" data-fichier="images/sortie-2.jpg">
-            <img src="images/sortie-2.jpg" alt="[Description]" onerror="this.remove()">
-          </div>
-          <h3>[Lieu de la sortie]</h3>
-          <p>[Court compte rendu de la visite.]</p>
-          <time>[Mois AAAA]</time>
-        </article>
-        <article>
-          <div class="media" data-fichier="images/sortie-3.jpg">
-            <img src="images/sortie-3.jpg" alt="[Description]" onerror="this.remove()">
-          </div>
-          <h3>[Lieu de la sortie]</h3>
-          <p>[Court compte rendu de la visite.]</p>
-          <time>[Mois AAAA]</time>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= ŒUVRE DU MOIS ================= -->
+  <!-- ================= L'ŒUVRE DE LA SEMAINE ================= -->
   <section class="section" id="oeuvre">
     <div class="conteneur oeuvre">
       <figure style="margin:0">
-        <div class="media portrait" data-fichier="images/oeuvre.jpg">
-          <img src="images/oeuvre.jpg" alt="[Description de l’œuvre]" onerror="this.remove()">
+        <div class="media portrait" data-fichier="images/oeuvre-semaine.jpg">
+          <img src="images/oeuvre-semaine.jpg" alt="[Description de l’œuvre de la semaine]" onerror="this.remove()">
         </div>
       </figure>
       <div>
-        <h2>[Titre de l’œuvre du mois]</h2>
-        <p class="texte">[Présentation et analyse rédigées par les élèves : contexte, composition, enjeux, postérité.]</p>
+        <span class="badge menthe">Une œuvre à regarder autrement</span>
+        <h2>L’œuvre de la semaine : [Titre]</h2>
+        <p class="texte">[Repères historiques, contexte de création et analyse plastique rédigés par les élèves pour apprendre à regarder l’œuvre autrement.]</p>
         <dl class="fiche">
-          <dt>Artiste</dt><dd>[Nom]</dd>
+          <dt>Artiste</dt><dd>[Nom de l’artiste]</dd>
           <dt>Date</dt><dd>[Année]</dd>
-          <dt>Courant</dt><dd>[Mouvement artistique]</dd>
+          <dt>Technique</dt><dd>[Huile sur toile, sculpture, installation…]</dd>
           <dt>Conservée à</dt><dd>[Musée ou lieu]</dd>
         </dl>
+        <div class="question-ouverte">
+          <strong>Question ouverte aux lecteurs :</strong>
+          <p>[Et vous, que ressentez-vous face à ce cadrage ou ce choix de couleurs ?]</p>
+        </div>
         <a class="btn" href="#">Lire l’analyse complète</a>
       </div>
     </div>
   </section>
 
-  <!-- ================= L'OPTION ================= -->
-  <section class="section alt" id="option">
-    <div class="conteneur apropos">
-      <div>
-        <h2>L’option Histoire des arts</h2>
-        <p class="texte">[Présentation générale de l’option, de son programme et de l’équipe pédagogique.]</p>
-      </div>
-      <div class="niveaux">
-        <div class="niveau">
-          <span class="badge">Première</span>
-          <h3>[Intitulé]</h3>
-          <p>[Programme, rythme, projets de l’année.]</p>
+  <!-- ================= NOS COUPS DE CŒUR ================= -->
+  <section class="section alt" id="coups-de-coeur">
+    <div class="conteneur">
+      <div class="titre-section">
+        <div>
+          <span class="badge jaune">Les choix des élèves</span>
+          <h2>Nos coups de cœur</h2>
         </div>
-        <div class="niveau">
-          <span class="badge corail">Terminale</span>
-          <h3>[Intitulé]</h3>
-          <p>[Programme, oral, projets de l’année.]</p>
-        </div>
+        <a class="lien" href="#">Tous les coups de cœur</a>
       </div>
+      <p class="chapo">Une œuvre, un artiste ou une exposition que nous souhaitons faire découvrir.</p>
+      <div class="sorties">
+        <article>
+          <div class="media" data-fichier="images/coup-1.jpg">
+            <img src="images/coup-1.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <span class="badge corail" style="margin:.9rem .6rem 0">Une œuvre</span>
+          <h3>[Titre de l’œuvre choisie]</h3>
+          <p>[Pourquoi cet élève a choisi cette œuvre et ce qu’elle lui évoque.]</p>
+          <time>Conseillé par [Prénom]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/coup-2.jpg">
+            <img src="images/coup-2.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <span class="badge" style="margin:.9rem .6rem 0">Un artiste</span>
+          <h3>[Nom de l’artiste]</h3>
+          <p>[Présentation de son univers et raisons de ce coup de cœur.]</p>
+          <time>Conseillé par [Prénom]</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/coup-3.jpg">
+            <img src="images/coup-3.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <span class="badge menthe" style="margin:.9rem .6rem 0">Une exposition</span>
+          <h3>[Titre de l’exposition]</h3>
+          <p>[Ce qui a séduit dans la scénographie et les œuvres présentées.]</p>
+          <time>Conseillé par [Prénom]</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= L'ART PRÈS DE CHEZ NOUS (GRENOBLE / ISÈRE) ================= -->
+  <section class="section" id="local">
+    <div class="conteneur">
+      <div class="titre-section">
+        <div>
+          <span class="badge menthe">Patrimoine et création à Grenoble et en Isère</span>
+          <h2>L’art près de chez nous</h2>
+        </div>
+        <a class="lien" href="#">Explorer le territoire</a>
+      </div>
+      <p class="chapo">Architecture, art urbain, lieux culturels et artistes du territoire grenoblois.</p>
+      <div class="sorties">
+        <article>
+          <div class="media" data-fichier="images/local-1.jpg">
+            <img src="images/local-1.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Art urbain — Street Art Fest Grenoble]</h3>
+          <p>[Focus sur une fresque murale ou un parcours d’art urbain dans les rues de Grenoble.]</p>
+          <time>Art urbain · Grenoble</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/local-2.jpg">
+            <img src="images/local-2.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Architecture — La Tour Perret ou le Magasin CNAC]</h3>
+          <p>[Découverte architecturale et patrimoniale au cœur de l’agglomération grenobloise.]</p>
+          <time>Architecture · Isère</time>
+        </article>
+        <article>
+          <div class="media" data-fichier="images/local-3.jpg">
+            <img src="images/local-3.jpg" alt="[Description]" onerror="this.remove()">
+          </div>
+          <h3>[Lieux culturels &amp; artistes locaux]</h3>
+          <p>[Rencontre avec un artiste ou présentation d’un lieu de création de la région.]</p>
+          <time>Création locale</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DÉBATS & PODCASTS ================= -->
+  <section class="section alt" id="debats">
+    <div class="conteneur">
+      <div class="titre-section">
+        <div>
+          <span class="badge corail">Discuter, argumenter, faire entendre nos voix</span>
+          <h2>Débats &amp; podcasts</h2>
+        </div>
+        <a class="lien" href="#">Tous les épisodes</a>
+      </div>
+      <p class="chapo">Questions d’art, chroniques audio et regards croisés sur les œuvres.</p>
+      <div class="podcasts">
+        <article class="carte-audio">
+          <div class="audio-entete">
+            <span class="pastille-audio">🎧</span>
+            <div>
+              <span class="badge">Chronique audio · 4 min</span>
+              <h3>[Épisode 1 : Faut-il tout expliquer d’une œuvre d’art ?]</h3>
+            </div>
+          </div>
+          <p>[Présentation de la chronique audio enregistrée par les élèves de l’option Histoire des arts.]</p>
+          <!-- Remplace src par le chemin de ton fichier mp3 dans le dossier audio/ -->
+          <audio controls preload="none">
+            <source src="audio/episode-1.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas la lecture audio.
+          </audio>
+        </article>
+
+        <article class="carte-audio">
+          <div class="audio-entete">
+            <span class="pastille-audio">🎙️</span>
+            <div>
+              <span class="badge jaune">Regards croisés · 6 min</span>
+              <h3>[Épisode 2 : L’art urbain a-t-il sa place au musée ?]</h3>
+            </div>
+          </div>
+          <p>[Discussion argumentée et confrontation de points de vue autour d’une œuvre étudiée en classe.]</p>
+          <audio controls preload="none">
+            <source src="audio/episode-2.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas la lecture audio.
+          </audio>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LE BLOG, C'EST AUSSI... ================= -->
+  <section class="section" id="bonus">
+    <div class="conteneur">
+      <div class="titre-section">
+        <h2>Le blog, c’est aussi…</h2>
+      </div>
+      <div class="bonus-grille">
+        <article class="carte-bonus">
+          <i class="pastille">💡</i>
+          <h3>Le saviez-vous ?</h3>
+          <p>Anecdotes, détails cachés et petites histoires de l’art repérés au fil de nos études.</p>
+        </article>
+        <article class="carte-bonus">
+          <i class="pastille">💬</i>
+          <h3>Le débat artistique</h3>
+          <p>Une question, plusieurs points de vue, des arguments construits par la classe.</p>
+        </article>
+        <article class="carte-bonus">
+          <i class="pastille">📓</i>
+          <h3>Les coulisses de l’HDA</h3>
+          <p>Carnets de visite, croquis, rencontres et projets menés au lycée Pierre Termier.</p>
+        </article>
+      </div>
+
+      <!-- Fonctionnement éditorial (issu de la maquette) -->
+      <aside class="editorial">
+        <h3>Fonctionnement éditorial</h3>
+        <p>Les élèves proposent et rédigent les articles ; l’enseignante relit et valide avant publication. Le blog <strong>Le Labo des Arts</strong> est destiné à la communauté du lycée Pierre Termier (Grenoble). Les modalités d’accès, les droits à l’image et les autorisations de publication sont vérifiés avec l’établissement.</p>
+      </aside>
     </div>
   </section>
 
@@ -204,27 +410,27 @@
 <footer class="pied">
   <div class="conteneur">
     <div>
-      <strong>HDA Pierre Termier</strong>
-      Option Histoire des arts · [Nom du lycée]
+      <strong>Le Labo des Arts</strong>
+      Le magazine culturel · Option Histoire des arts · Lycée Pierre Termier (Grenoble)
     </div>
     <div>
-      Contact : [adresse e-mail]<br>
-      <a href="#">Mentions légales</a> · <a href="#">Crédits des images</a>
+      Contact : [adresse e-mail de l’option]<br>
+      <a href="#bonus">Fonctionnement éditorial</a> · <a href="#">Mentions légales</a> · <a href="#">Crédits des images</a>
     </div>
   </div>
 </footer>
 
 <script>
-  // Filtre Premières / Terminales sur les actualités
+  // Filtre par catégorie sur l'actualité des arts
   var boutons = document.querySelectorAll('.filtre button');
   var articles = document.querySelectorAll('#actus .article');
   boutons.forEach(function (bouton) {
     bouton.addEventListener('click', function () {
       boutons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
       bouton.setAttribute('aria-pressed', 'true');
-      var niveau = bouton.dataset.niveau;
+      var cat = bouton.dataset.categorie;
       articles.forEach(function (a) {
-        a.hidden = (niveau !== 'tous' && a.dataset.niveau !== niveau);
+        a.hidden = (cat !== 'tous' && a.dataset.categorie !== cat);
       });
     });
   });

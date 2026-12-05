@@ -1,40 +1,34 @@
 /* ==========================================================
-   Le Labo des Arts — Lycée Pierre Termier (Grenoble)
-   ========================================================== */
-
+Le Labo des Arts — Lycée Pierre Termier (Grenoble)
+========================================================== */
 :root{
-  --blanc:#ffffff;
-  --fond-alt:#f1f3ff;
-  --encre:#1b1d2a;
-  --gris:#575c70;
-  --trait:#e4e7f5;
-
-  --bleu:#3347e0;
-  --bleu-fonce:#2433b3;
-  --bleu-pale:#e6e9ff;
-  --jaune:#ffd45e;
-  --jaune-pale:#fff3c9;
-  --corail:#ff7a6b;
-  --corail-pale:#ffe5e1;
-  --menthe:#2fb58a;
-  --menthe-pale:#d9f5ea;
-
-  --rond:24px;
-  --titre:"Fraunces",Georgia,"Times New Roman",serif;
-  --texte:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+--blanc:#ffffff;
+--fond-alt:#f1f3ff;
+--encre:#1b1d2a;
+--gris:#575c70;
+--trait:#e4e7f5;
+--bleu:#3347e0;
+--bleu-fonce:#2433b3;
+--bleu-pale:#e6e9ff;
+--jaune:#ffd45e;
+--jaune-pale:#fff3c9;
+--corail:#ff7a6b;
+--corail-pale:#ffe5e1;
+--menthe:#2fb58a;
+--menthe-pale:#d9f5ea;
+--rond:24px;
+--titre:"Fraunces",Georgia,"Times New Roman",serif;
+--texte:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
-
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:6rem}
-body{margin:0;background:var(--blanc);color:var(--encre);font:400 1.02rem/1.7 var(--texte)}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;background:var(--blanc)}
+body{margin:0;color:var(--encre);font:400 1.02rem/1.7 var(--texte)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--titre);font-weight:700;line-height:1.15;margin:0}
 p{margin:0}
 :focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
-
 .conteneur{max-width:1180px;margin:0 auto;padding:0 1.5rem}
-
 /* ---------- En-tête & Logo ---------- */
 .entete{position:sticky;top:0;z-index:50;padding:.8rem 0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--trait)}
 .entete .conteneur{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
@@ -43,13 +37,11 @@ p{margin:0}
 .menu{display:flex;gap:.2rem;font-weight:700;font-size:.9rem;overflow-x:auto}
 .menu a{padding:.45rem .85rem;border-radius:99px;color:var(--gris);white-space:nowrap;transition:background .2s,color .2s}
 .menu a:hover{background:var(--bleu-pale);color:var(--bleu)}
-
 /* ---------- Boutons ---------- */
 .btn{display:inline-block;padding:.85rem 1.7rem;font-weight:800;font-size:.95rem;border:2px solid var(--encre);border-radius:99px;transition:transform .15s,background .2s,color .2s}
 .btn:hover{background:var(--encre);color:var(--blanc);transform:translateY(-2px)}
 .btn.plein{background:var(--bleu);border-color:var(--bleu);color:var(--blanc)}
 .btn.plein:hover{background:var(--bleu-fonce);border-color:var(--bleu-fonce)}
-
 /* ---------- Zone image ---------- */
 .media{position:relative;margin:0;background:var(--bleu-pale);overflow:hidden;border-radius:var(--rond);aspect-ratio:4/3}
 .media::after{content:attr(data-fichier);position:absolute;inset:0;display:grid;place-items:center;padding:1rem;text-align:center;font-size:.85rem;font-weight:600;color:var(--bleu)}
@@ -58,7 +50,6 @@ p{margin:0}
 .media.large{aspect-ratio:16/10}
 .media.carre{aspect-ratio:1/1;border-radius:20px}
 .legende{margin-top:.8rem;font-size:.85rem;color:var(--gris);padding-left:.4rem}
-
 /* ---------- Accueil ---------- */
 .accueil{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem;align-items:center;padding:3rem 0 4rem}
 .surtitre{font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--bleu);margin-bottom:.7rem}
@@ -70,7 +61,6 @@ p{margin:0}
 .visuel::before{width:38%;aspect-ratio:1;background:var(--jaune);top:-7%;right:-5%}
 .visuel::after{width:22%;aspect-ratio:1;background:var(--corail);bottom:10%;left:-6%}
 .visuel .media{position:relative;z-index:1;border-radius:40px;box-shadow:0 20px 40px -22px rgba(51,71,224,.45)}
-
 /* ---------- Rubriques ---------- */
 .rubriques{padding:0 0 1.5rem}
 .rubriques ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
@@ -85,7 +75,6 @@ p{margin:0}
 .rubriques .pastille{flex:none;display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--blanc);font-size:1.4rem;font-style:normal}
 .rubriques strong{display:block;font-family:var(--titre);font-size:1.25rem;line-height:1.2}
 .rubriques span{display:block;margin-top:.25rem;font-size:.86rem;color:var(--gris);line-height:1.45}
-
 /* ---------- Sections ---------- */
 .section{padding:5rem 0}
 .section.alt{background:var(--fond-alt);border-radius:48px;margin:0 .8rem}
@@ -94,13 +83,11 @@ p{margin:0}
 .chapo{color:var(--gris);font-size:1.05rem;max-width:62ch;margin-bottom:2.2rem}
 .lien{font-size:.92rem;font-weight:800;color:var(--bleu);padding:.5rem 1.1rem;border-radius:99px;background:var(--bleu-pale);transition:background .2s,color .2s}
 .lien:hover{background:var(--bleu);color:var(--blanc)}
-
 /* Filtre Actualités */
 .filtre{display:inline-flex;gap:.3rem;margin:1rem 0 2rem;padding:.3rem;background:var(--blanc);border-radius:99px}
 .filtre button{font:800 .9rem var(--texte);padding:.55rem 1.3rem;border:0;border-radius:99px;background:transparent;color:var(--gris);cursor:pointer;transition:background .2s,color .2s}
 .filtre button:hover{color:var(--encre)}
 .filtre button[aria-pressed="true"]{background:var(--bleu);color:var(--blanc)}
-
 /* Actus */
 .actus{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem}
 .article h3{font-size:1.65rem;margin:1rem 0 .5rem}
@@ -115,7 +102,6 @@ p{margin:0}
 .liste-actus .article{display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:center;padding:1rem;border-radius:var(--rond);background:var(--blanc)}
 .liste-actus h3{margin-top:0;font-size:1.25rem}
 .article[hidden]{display:none}
-
 /* Grilles de cartes */
 .sorties{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.6rem}
 .sorties article{background:var(--fond-alt);padding:.9rem .9rem 1.5rem;border-radius:calc(var(--rond) + 8px)}
@@ -124,7 +110,6 @@ p{margin:0}
 .sorties h3{font-size:1.45rem;margin:.9rem .6rem .4rem}
 .sorties p{margin:0 .6rem;color:var(--gris);font-size:.94rem}
 .sorties time{display:inline-block;margin:.8rem .6rem 0;font-size:.8rem;font-weight:800;color:var(--bleu);background:var(--bleu-pale);padding:.2rem .8rem;border-radius:99px}
-
 /* Œuvre de la semaine */
 .oeuvre{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center}
 .oeuvre h2{font-size:clamp(2rem,4vw,3.1rem);margin:.5rem 0 1.1rem}
@@ -135,7 +120,6 @@ p{margin:0}
 .question-ouverte{padding:1.1rem 1.4rem;margin-bottom:1.6rem;border-left:4px solid var(--menthe);background:var(--menthe-pale);border-radius:0 var(--rond) var(--rond) 0}
 .question-ouverte strong{display:block;font-size:.92rem;color:#18785a;margin-bottom:.2rem}
 .question-ouverte p{font-size:.95rem;color:var(--encre)}
-
 /* Débats & Podcasts */
 .podcasts{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
 .carte-audio{background:var(--blanc);padding:1.8rem;border-radius:var(--rond);display:flex;flex-direction:column;gap:1rem}
@@ -144,7 +128,6 @@ p{margin:0}
 .carte-audio h3{font-size:1.35rem;margin-top:.45rem}
 .carte-audio p{color:var(--gris);font-size:.95rem}
 .carte-audio audio{width:100%;margin-top:auto}
-
 /* Le blog, c'est aussi... */
 .bonus-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.5rem}
 .carte-bonus{padding:1.8rem;border-radius:var(--rond);background:var(--fond-alt)}
@@ -153,28 +136,41 @@ p{margin:0}
 .carte-bonus .pastille{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--blanc);font-size:1.35rem;font-style:normal;margin-bottom:1rem}
 .carte-bonus h3{font-size:1.4rem;margin-bottom:.5rem}
 .carte-bonus p{color:var(--gris);font-size:.95rem}
-
 .editorial{margin-top:2.5rem;padding:1.8rem 2rem;border-radius:var(--rond);border:2px dashed var(--trait);background:var(--blanc)}
 .editorial h3{font-size:1.25rem;margin-bottom:.4rem;color:var(--bleu)}
 .editorial p{color:var(--gris);font-size:.94rem}
-
 /* ---------- Pied de page ---------- */
 .pied{margin-top:.8rem;background:var(--bleu);color:#dfe3ff;padding:3rem 0;font-size:.94rem;border-radius:48px 48px 0 0}
 .pied .conteneur{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
 .pied strong{display:block;font-family:var(--titre);font-size:1.6rem;color:var(--blanc);margin-bottom:.3rem}
 .pied a:hover{color:var(--blanc);text-decoration:underline}
-
 /* ---------- Mobile ---------- */
 @media (max-width:920px){
-  .accueil,.oeuvre,.actus,.podcasts{grid-template-columns:1fr;gap:2.2rem}
-  .accueil{padding:1.5rem 0 3rem}
-  .rubriques ul,.bonus-grille{grid-template-columns:1fr}
-  .section{padding:3.5rem 0}
-  .section.alt,.pied{border-radius:32px}
-  .pied{border-radius:32px 32px 0 0}
-  .liste-actus .article{grid-template-columns:100px 1fr}
+.accueil,.oeuvre,.actus,.podcasts{grid-template-columns:1fr;gap:2.2rem}
+.accueil{padding:1.5rem 0 3rem}
+.rubriques ul,.bonus-grille{grid-template-columns:1fr}
+.section{padding:3.5rem 0}
+.section.alt,.pied{border-radius:32px}
+.pied{border-radius:32px 32px 0 0}
+.liste-actus .article{grid-template-columns:100px 1fr}
 }
 @media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important}
+html{scroll-behavior:auto}
+*{transition:none!important}
+}
+
+/* ---------- Fond d'œuvre d'art flouté ---------- */
+body::before{
+  content:"";
+  position:fixed;
+  inset:-5%;
+  z-index:-1;
+  background-image:url("images/fond.jpg"); /* 👈 remplace par le chemin de ton image */
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  filter:blur(28px) saturate(1.1);
+  opacity:.35;
+  transform:scale(1.1);
+  pointer-events:none;
 }

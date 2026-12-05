@@ -165,26 +165,29 @@ body::before{
   position:fixed;
   inset:-5%;
   z-index:-1;
-  background-image:url("fond.jpg");
+  background-image:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url("images/fond.jpg");
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
-  filter:blur(10px) saturate(1.1);
-  opacity:.45;
+  filter:blur(8px);
   transform:scale(1.1);
   pointer-events:none;
 }
 
 /* ---------- Grand logo dans le pied de page ---------- */
-.logo-grand {
-  height: 110px;       /* Taille beaucoup plus grande */
-  width: auto;
-  margin-bottom: 1rem; /* Espace entre le logo et le texte */
-  border-radius: 20px; /* Coins arrondis comme dans le header */
-  background: var(--blanc); /* Fond blanc au cas où ton image est transparente */
-  padding: 12px;       /* Petit espace blanc autour du logo */
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); /* Ombre pour le détacher du bleu */
-  display: block;
+.logo-grand{
+  height:110px;
+  width:auto;
+  max-width:100%;
+  margin-bottom:1rem;
+  border-radius:20px;
+  background:var(--blanc);
+  padding:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  display:block;
+}
+@media (max-width:920px){
+  .logo-grand{height:80px;padding:10px}
 }
 
 /* Sur mobile, on le réduit un tout petit peu pour que ça ne prenne pas trop de place */

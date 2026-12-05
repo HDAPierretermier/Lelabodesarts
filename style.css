@@ -165,12 +165,12 @@ body::before{
   position:fixed;
   inset:-5%;
   z-index:-1;
-  background-image:url("fond.jpg"); /* 👈 remplace par le chemin de ton image */
+  background-image:url("fond.jpg");
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
   filter:blur(28px) saturate(1.1);
-  opacity:.35;
+  opacity:.45;
   transform:scale(1.1);
   pointer-events:none;
 }
